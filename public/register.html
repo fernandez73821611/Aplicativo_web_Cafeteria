@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unirme a la lista · Kōhi</title>
+  <meta name="description" content="Kōhi, café de especialidad. Próxima apertura.">
+  <meta name="theme-color" content="#12100e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="logo" href="/">Kōhi</a></header>
+  <main class="panel">
+    <section id="register">
+      <h1>Unirme a la lista</h1>
+      <p class="lead">Te guardamos un sitio para la apertura.</p>
+      <form id="register-form" novalidate>
+        <label for="name">Nombre</label>
+        <input id="name" name="name" autocomplete="name" maxlength="255" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="255" required>
+        <label for="password">Contraseña</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required>
+        <label for="confirm">Confirmar contraseña</label>
+        <input id="confirm" name="confirm" type="password" autocomplete="new-password" required>
+        <p class="message" role="alert"></p>
+        <button class="button" type="submit">Unirme a la lista</button>
+      </form>
+      <p class="alternate">¿Ya tienes cuenta? <a href="/login.html">Inicia sesión</a></p>
+    </section>
+    <section id="success" class="success" tabindex="-1" hidden>
+      <h1>¡Estás en la lista!</h1>
+      <p class="success-position">Tu posición: <strong id="position"></strong></p>
+      <a class="button" href="/login.html">Iniciar sesión</a>
+    </section>
+  </main>
+  <noscript><p class="panel">Esta página necesita JavaScript para funcionar.</p></noscript>
+  <script type="module" src="/js/register.js"></script>
+</body>
+</html>
